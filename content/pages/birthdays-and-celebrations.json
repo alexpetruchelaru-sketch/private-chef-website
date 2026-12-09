@@ -1,0 +1,57 @@
+{
+  "kind": "event",
+  "date": "2026-12-09",
+  "image": "/img/sobremesa-menu-celebration-lamb-private-chef-gran-canaria.webp",
+  "menus": ["sobremesa", "brasa"],
+  "related": ["villa-dinner", "yacht-and-long-stays", "how-pricing-works"],
+  "en": {
+    "slug": "birthdays-and-celebrations",
+    "title": "Private Chef for Birthdays and Celebrations in Gran Canaria",
+    "seoTitle": "Private Chef for Birthdays and Celebrations",
+    "eyebrow": "Celebrations",
+    "description": "A private chef for birthdays, anniversaries and celebrations in Gran Canaria. Sobremesa is the celebration menu, and any dinner can be written around a dish that matters to you.",
+    "lede": "Birthdays, anniversaries and family tables, cooked at home so nobody has to leave the party to host it.",
+    "imageAlt": "A rack of meat carved onto a ridged plate on a wooden kitchen table",
+    "sections": [
+      { "h": "The celebration menu", "p": [
+        "Sobremesa is named for the hour after the plates are cleared. It runs from prawn on focaccia with black garlic, through hand-cut beef under a cured yolk, to suckling pig confited for six hours. It ends with island cheeses, quince and gofio, so the evening has somewhere left to go."
+      ]},
+      { "h": "Or something that is only yours", "p": [
+        "A birthday can be built around a dish somebody has been talking about for years. A dinner can start from one ingredient, or be a tasting for two, or canapés for forty. If none of the five menus is quite your evening, tell me what is, and I will write one for your table.",
+        "For a crowd that wants to stay outside, Brasa is cooked over coals and brought to the table as it comes off the fire. It needs at least six people."
+      ]},
+      { "h": "Bigger tables", "p": [
+        "Groups of nine or more are quoted at a lower rate per person. I need at least five days’ notice, and for a date in high season it helps to ask earlier."
+      ]}
+    ],
+    "faq": [
+      { "q": "Can you cook for a large group?", "a": "Yes. Canapés for forty are possible, and groups of nine or more are quoted at a lower rate per person." },
+      { "q": "Can the menu be built around a particular dish?", "a": "Yes. Tell me the dish, or who it is for, when you enquire and I will write the menu around it." }
+    ]
+  },
+  "es": {
+    "slug": "cumpleanos-y-celebraciones",
+    "title": "Chef privado para cumpleaños y celebraciones en Gran Canaria",
+    "seoTitle": "Chef privado para cumpleaños y celebraciones",
+    "eyebrow": "Celebraciones",
+    "description": "Un chef privado para cumpleaños, aniversarios y celebraciones en Gran Canaria. Sobremesa es el menú de celebración, y cualquier cena puede escribirse en torno a un plato que te importe.",
+    "lede": "Cumpleaños, aniversarios y mesas familiares, cocinados en casa para que nadie tenga que irse de la fiesta para atenderla.",
+    "imageAlt": "Un costillar tallado sobre un plato con surcos en una mesa de cocina de madera",
+    "sections": [
+      { "h": "El menú de celebración", "p": [
+        "Sobremesa se llama así por la hora que sigue a retirar los platos. Va de la gamba sobre focaccia con ajo negro, pasando por la ternera cortada a mano bajo una yema curada, hasta el cochinillo confitado durante seis horas. Termina con quesos de la isla, membrillo y gofio, para que la noche tenga adónde ir."
+      ]},
+      { "h": "O algo que sea solo tuyo", "p": [
+        "Un cumpleaños puede construirse en torno a un plato del que alguien lleva años hablando. Una cena puede partir de un solo ingrediente, ser un menú degustación para dos o unos canapés para cuarenta. Si ninguno de los cinco menús es del todo tu noche, dime cuál es y escribo uno para tu mesa.",
+        "Para un grupo que quiere quedarse fuera, Brasa se cocina sobre brasas y llega a la mesa según sale del fuego. Necesita al menos seis personas."
+      ]},
+      { "h": "Mesas grandes", "p": [
+        "Los grupos de nueve o más tienen un precio por persona más bajo. Necesito al menos cinco días de antelación, y para una fecha de temporada alta conviene preguntar antes."
+      ]}
+    ],
+    "faq": [
+      { "q": "¿Puedes cocinar para un grupo grande?", "a": "Sí. Son posibles canapés para cuarenta, y los grupos de nueve o más tienen un precio por persona más bajo." },
+      { "q": "¿Se puede construir el menú en torno a un plato concreto?", "a": "Sí. Dime el plato, o para quién es, al consultar y escribo el menú en torno a él." }
+    ]
+  }
+}

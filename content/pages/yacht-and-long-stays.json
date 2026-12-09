@@ -1,0 +1,59 @@
+{
+  "kind": "event",
+  "date": "2026-12-09",
+  "image": "/img/private-chef-fish-course-service-gran-canaria.webp",
+  "menus": ["huerta", "travesia", "media-manana"],
+  "related": ["mogan-puerto-rico", "las-palmas", "how-pricing-works"],
+  "en": {
+    "slug": "yacht-and-long-stays",
+    "title": "Private Chef for Yachts and Long Stays in Gran Canaria",
+    "seoTitle": "Private Chef for Yachts and Long Stays",
+    "eyebrow": "Yachts and longer bookings",
+    "description": "A private chef for multi-day villa stays and yacht service in Gran Canaria, plus weekly meal prep for residents. Quoted separately for each booking.",
+    "lede": "Cooking for more than one evening: a week in a villa, a day on a yacht, or regular meals for someone who lives here.",
+    "imageAlt": "A plated fish course being served at a private dinner in Gran Canaria",
+    "sections": [
+      { "h": "Several days in a villa", "p": [
+        "A week of cooking for a villa full of people who all want something different is something I do. Menus are written for the group, and each booking is quoted separately because the work depends on the number of meals and guests.",
+        "One stay can include brunch, dinner and a long afternoon over coals."
+      ]},
+      { "h": "Yachts", "p": [
+        "Yachts at Pasito Blanco and Puerto de Mogán are by arrangement. Tell me the date, how many are aboard and where the boat is berthed, and I will confirm what is possible.",
+        "I only cook. For the boat itself, a villa or a driver at the airport, I recommend Alba Zas, a private concierge for Gran Canaria, Lanzarote and Fuerteventura."
+      ]},
+      { "h": "Residents", "p": [
+        "If you live on the island or run a holiday let, weekly meal prep is available. It is quoted separately from a dinner, depending on how many meals you need and how often."
+      ]}
+    ],
+    "faq": [
+      { "q": "How are multi-day bookings priced?", "a": "Each one is quoted separately, since it depends on the number of meals, the guests and the dates." },
+      { "q": "Do you do weekly meal prep?", "a": "Yes, for residents and holiday lets. It is quoted separately from a dinner." }
+    ]
+  },
+  "es": {
+    "slug": "yates-y-estancias-largas",
+    "title": "Chef privado para yates y estancias largas en Gran Canaria",
+    "seoTitle": "Chef privado para yates y estancias largas",
+    "eyebrow": "Yates y reservas largas",
+    "description": "Un chef privado para estancias de varios días en villas y servicio en yates en Gran Canaria, además de preparación semanal de comidas para residentes. Presupuesto aparte para cada reserva.",
+    "lede": "Cocinar para más de una noche: una semana en una villa, un día en un yate o comidas regulares para quien vive aquí.",
+    "imageAlt": "Un plato de pescado servido en una cena privada en Gran Canaria",
+    "sections": [
+      { "h": "Varios días en una villa", "p": [
+        "Cocinar una semana para una villa llena de gente que quiere cosas distintas es algo que hago. Los menús se escriben para el grupo, y cada reserva se presupuesta aparte porque el trabajo depende del número de comidas y de invitados.",
+        "Una misma estancia puede incluir un brunch, una cena y una tarde larga sobre brasas."
+      ]},
+      { "h": "Yates", "p": [
+        "Los yates de Pasito Blanco y Puerto de Mogán son bajo petición. Dime la fecha, cuántos sois a bordo y dónde está amarrado el barco, y te confirmo qué es posible.",
+        "Yo solo cocino. Para el barco en sí, una villa o un conductor en el aeropuerto recomiendo a Alba Zas, un conserje privado para Gran Canaria, Lanzarote y Fuerteventura."
+      ]},
+      { "h": "Residentes", "p": [
+        "Si vives en la isla o gestionas un alquiler vacacional, hay preparación semanal de comidas. Se presupuesta aparte de una cena, según cuántas comidas necesites y con qué frecuencia."
+      ]}
+    ],
+    "faq": [
+      { "q": "¿Cómo se presupuestan las reservas de varios días?", "a": "Cada una se presupuesta aparte, porque depende del número de comidas, de los invitados y de las fechas." },
+      { "q": "¿Haces preparación semanal de comidas?", "a": "Sí, para residentes y alquileres vacacionales. Se presupuesta aparte de una cena." }
+    ]
+  }
+}

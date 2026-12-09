@@ -1,0 +1,63 @@
+{
+  "kind": "guide",
+  "date": "2026-12-09",
+  "image": "/img/private-chef-starter-leaves-flowers-gran-canaria.webp",
+  "menus": ["huerta", "travesia", "sobremesa", "brasa", "media-manana"],
+  "related": ["villa-dinner", "birthdays-and-celebrations", "maspalomas"],
+  "en": {
+    "slug": "how-pricing-works",
+    "title": "How Private Chef Pricing Works in Gran Canaria",
+    "seoTitle": "How Private Chef Pricing Works in Gran Canaria",
+    "eyebrow": "Pricing",
+    "description": "How a private chef in Gran Canaria prices a booking: menu, number of guests, date and location. Every quote is all in, with nothing added on the night.",
+    "lede": "There is no price list on this site, and the reason is simple: I write each menu for the table that booked it, so each booking is priced on its own.",
+    "imageAlt": "A starter of leaves and flowers plated at a private dinner",
+    "sections": [
+      { "h": "Four things set the price", "p": [
+        "The menu you choose, how many are at the table, the date, and where you are on the island. Tell me those four and you will have a full price the same day."
+      ]},
+      { "h": "What the price includes", "p": [
+        "Every quote is all in: designing the menu around your table, the shopping, all the ingredients, the cooking, service at your table and the cleaning up afterwards. Nothing is added on the night."
+      ]},
+      { "h": "What changes it", "p": [
+        "Groups of nine or more are quoted at a lower rate per person. Anything beyond about 30 km carries a small travel supplement. The lobster, which can be a first course or a main on any of the three menus, is at market price because it moves from week to week.",
+        "Weekly meal prep, multi-day villa stays and yacht service are each quoted separately. A custom menu, such as a tasting for two or canapés for forty, is priced for what it asks of the kitchen."
+      ]},
+      { "h": "Before you ask", "p": [
+        "I need at least five days’ notice, because some ingredients come from specific suppliers and take days to arrive. Tell me about vegetarian guests or allergies at the enquiry stage and the menu is written around them."
+      ]}
+    ],
+    "faq": [
+      { "q": "What does a private chef in Gran Canaria cost?", "a": "It depends on the menu, the number of guests, the date and where you are on the island. Send me those four details and you will have a full price the same day." },
+      { "q": "Is there anything extra on the night?", "a": "No. Every quote includes the menu design, shopping, ingredients, cooking, service and cleaning up." }
+    ]
+  },
+  "es": {
+    "slug": "como-funciona-el-precio",
+    "title": "Cómo se calcula el precio de un chef privado en Gran Canaria",
+    "seoTitle": "Cómo se calcula el precio de un chef privado",
+    "eyebrow": "Precio",
+    "description": "Cómo presupuesta una reserva un chef privado en Gran Canaria: menú, número de invitados, fecha y lugar. Cada presupuesto es completo, sin añadidos la noche del servicio.",
+    "lede": "En esta web no hay lista de precios, y la razón es sencilla: escribo cada menú para la mesa que reserva, así que cada reserva se presupuesta por separado.",
+    "imageAlt": "Un entrante de hojas y flores emplatado en una cena privada",
+    "sections": [
+      { "h": "Cuatro cosas fijan el precio", "p": [
+        "El menú que elijas, cuántos estáis en la mesa, la fecha y en qué parte de la isla estás. Dime esas cuatro y ese mismo día tienes un precio completo."
+      ]},
+      { "h": "Qué incluye el precio", "p": [
+        "Cada presupuesto es completo: diseñar el menú en torno a tu mesa, la compra, todos los ingredientes, la cocina, el servicio en tu mesa y la limpieza posterior. No se añade nada la noche del servicio."
+      ]},
+      { "h": "Qué lo cambia", "p": [
+        "Los grupos de nueve o más tienen un precio por persona más bajo. Más allá de unos 30 km hay un pequeño suplemento de desplazamiento. El bogavante, que puede ser primero o principal en cualquiera de los tres menús, va a precio de mercado porque cambia de una semana a otra.",
+        "La preparación semanal de comidas, las estancias de varios días en villa y el servicio en yate se presupuestan cada uno por separado. Un menú a medida, como una degustación para dos o unos canapés para cuarenta, se valora según lo que pide a la cocina."
+      ]},
+      { "h": "Antes de preguntar", "p": [
+        "Necesito al menos cinco días de antelación, porque algunos ingredientes vienen de proveedores concretos y tardan días en llegar. Cuéntame al consultar si hay invitados vegetarianos o alergias y el menú se escribe en torno a ellos."
+      ]}
+    ],
+    "faq": [
+      { "q": "¿Cuánto cuesta un chef privado en Gran Canaria?", "a": "Depende del menú, del número de invitados, de la fecha y de dónde estés en la isla. Mándame esos cuatro datos y ese mismo día tienes un precio completo." },
+      { "q": "¿Hay algún extra la noche del servicio?", "a": "No. Cada presupuesto incluye el diseño del menú, la compra, los ingredientes, la cocina, el servicio y la limpieza." }
+    ]
+  }
+}

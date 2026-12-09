@@ -1,0 +1,59 @@
+{
+  "kind": "area",
+  "date": "2026-12-09",
+  "image": "/img/private-chef-table-full-spread-gran-canaria.webp",
+  "menus": ["huerta", "sobremesa", "media-manana"],
+  "related": ["maspalomas", "yacht-and-long-stays", "how-pricing-works"],
+  "en": {
+    "slug": "las-palmas",
+    "title": "Private Chef in Las Palmas de Gran Canaria",
+    "seoTitle": "Private Chef in Las Palmas de Gran Canaria",
+    "eyebrow": "Las Palmas de Gran Canaria",
+    "description": "Private chef in Las Palmas de Gran Canaria. Dinner or late breakfast cooked in your home, served at your table, with weekly meal prep for residents.",
+    "lede": "I cook in homes and apartments in Las Palmas de Gran Canaria, for dinners at home and for people who live here and want help during the week.",
+    "imageAlt": "A table spread with several shared dishes at a private dinner",
+    "sections": [
+      { "h": "A dinner at home", "p": [
+        "Apartment kitchens can be small, so I bring my own pans, board, knives and thermometer and ask only for an oven and two working burners. A photograph of the kitchen when you book lets me plan the menu around the space.",
+        "I shop that morning, arrive two hours before service, serve each course at your table and leave the kitchen clean."
+      ]},
+      { "h": "For residents", "p": [
+        "If you live on the island, I also do weekly meal prep. It is quoted separately from a dinner, since it depends on how many meals you need and how often.",
+        "For a dinner party, Huerta suits a table that wants something led by the market. Sobremesa suits a celebration, and Media Mañana suits a late breakfast that nobody is in a hurry to finish."
+      ]},
+      { "h": "Booking", "p": [
+        "I need at least five days’ notice for a dinner. Tell me the date and how many are coming and you will have a full price the same day."
+      ]}
+    ],
+    "faq": [
+      { "q": "Do you do weekly meal prep in Las Palmas?", "a": "Yes, for residents. It is quoted separately and depends on how many meals you need and how often." },
+      { "q": "Is a small apartment kitchen enough?", "a": "Usually, yes. I need an oven and two working burners and bring everything else. A photograph of the kitchen when you book helps me plan." }
+    ]
+  },
+  "es": {
+    "slug": "las-palmas",
+    "title": "Chef privado en Las Palmas de Gran Canaria",
+    "seoTitle": "Chef privado en Las Palmas de Gran Canaria",
+    "eyebrow": "Las Palmas de Gran Canaria",
+    "description": "Chef privado en Las Palmas de Gran Canaria. Cena o desayuno tardío cocinado en tu casa, servido en tu mesa, y preparación semanal de comidas para residentes.",
+    "lede": "Cocino en casas y apartamentos de Las Palmas de Gran Canaria, para cenas en casa y para quienes viven aquí y quieren ayuda durante la semana.",
+    "imageAlt": "Una mesa con varios platos para compartir en una cena privada",
+    "sections": [
+      { "h": "Una cena en casa", "p": [
+        "Las cocinas de los apartamentos pueden ser pequeñas, así que llevo mis propias sartenes, tabla, cuchillos y termómetro y solo pido un horno y dos fuegos que funcionen. Una foto de la cocina al reservar me permite planear el menú según el espacio.",
+        "Hago la compra esa misma mañana, llego dos horas antes del servicio, sirvo cada plato en tu mesa y dejo la cocina limpia."
+      ]},
+      { "h": "Para residentes", "p": [
+        "Si vives en la isla, también hago preparación semanal de comidas. Se presupuesta aparte de una cena, porque depende de cuántas comidas necesites y con qué frecuencia.",
+        "Para una cena con invitados, Huerta encaja con una mesa que quiere algo guiado por el mercado. Sobremesa encaja con una celebración, y Media Mañana con un desayuno tardío que nadie tiene prisa por terminar."
+      ]},
+      { "h": "Cómo reservar", "p": [
+        "Para una cena necesito al menos cinco días de antelación. Dime la fecha y cuántos vais a ser, y ese mismo día tienes un precio completo."
+      ]}
+    ],
+    "faq": [
+      { "q": "¿Haces preparación semanal de comidas en Las Palmas?", "a": "Sí, para residentes. Se presupuesta aparte y depende de cuántas comidas necesites y con qué frecuencia." },
+      { "q": "¿Basta la cocina de un apartamento pequeño?", "a": "Normalmente sí. Necesito un horno y dos fuegos que funcionen, y llevo todo lo demás. Una foto de la cocina al reservar me ayuda a planificar." }
+    ]
+  }
+}

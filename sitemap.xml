@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/"/>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/"/>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -21,7 +21,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/recipes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/recetas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/recipes/"/>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -29,7 +29,151 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/recipes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/recetas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/recipes/"/>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/birthdays-and-celebrations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/birthdays-and-celebrations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/cumpleanos-y-celebraciones/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/birthdays-and-celebrations/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/cumpleanos-y-celebraciones/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/birthdays-and-celebrations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/cumpleanos-y-celebraciones/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/birthdays-and-celebrations/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/brunch/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/brunch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/brunch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/brunch/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/brunch/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/brunch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/brunch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/brunch/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/how-pricing-works/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/how-pricing-works/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/como-funciona-el-precio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/how-pricing-works/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/como-funciona-el-precio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/how-pricing-works/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/como-funciona-el-precio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/how-pricing-works/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/las-palmas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/las-palmas/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/las-palmas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/las-palmas/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/las-palmas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/las-palmas/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/las-palmas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/las-palmas/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/maspalomas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/maspalomas/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/maspalomas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/maspalomas/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/maspalomas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/maspalomas/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/maspalomas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/maspalomas/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/mogan-puerto-rico/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/mogan-puerto-rico/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/mogan-puerto-rico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/mogan-puerto-rico/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/mogan-puerto-rico/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/mogan-puerto-rico/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/mogan-puerto-rico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/mogan-puerto-rico/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/villa-dinner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/villa-dinner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/cena-en-villa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/villa-dinner/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/cena-en-villa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/villa-dinner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/cena-en-villa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/villa-dinner/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/private-chef/yacht-and-long-stays/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/yacht-and-long-stays/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/yates-y-estancias-largas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/yacht-and-long-stays/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexchelaru.com/es/chef-privado/yates-y-estancias-largas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexchelaru.com/private-chef/yacht-and-long-stays/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexchelaru.com/es/chef-privado/yates-y-estancias-largas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexchelaru.com/private-chef/yacht-and-long-stays/"/>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>

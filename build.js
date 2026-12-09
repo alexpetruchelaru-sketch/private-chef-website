@@ -170,7 +170,7 @@ ${opts.image ? `<meta property="og:image" content="${esc(SITE + opts.image)}">` 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Karla:wght@300;400;500;600;700&display=swap">
-<link rel="stylesheet" href="/styles.css?v=23">
+<link rel="stylesheet" href="/styles.css?v=24">
 <script type="application/ld+json">
 ${JSON.stringify(opts.schema, null, 2)}
 </script>
@@ -193,12 +193,17 @@ ${JSON.stringify(opts.schema, null, 2)}
 <main id="main" class="recipe-page">`;
 }
 
+const footRows = {
+  en: "<p class=\"foot-links\" aria-label=\"Private chef services\"><a href=\"/private-chef/maspalomas/\">Maspalomas</a> <a href=\"/private-chef/mogan-puerto-rico/\">Mogán and Puerto Rico</a> <a href=\"/private-chef/las-palmas/\">Las Palmas</a> <a href=\"/private-chef/villa-dinner/\">Villa dinners</a> <a href=\"/private-chef/birthdays-and-celebrations/\">Celebrations</a> <a href=\"/private-chef/brunch/\">Brunch</a> <a href=\"/private-chef/yacht-and-long-stays/\">Yachts and long stays</a> <a href=\"/private-chef/how-pricing-works/\">How pricing works</a></p>",
+  es: "<p class=\"foot-links\" aria-label=\"Servicios de chef privado\"><a href=\"/es/chef-privado/maspalomas/\">Maspalomas</a> <a href=\"/es/chef-privado/mogan-puerto-rico/\">Mogán y Puerto Rico</a> <a href=\"/es/chef-privado/las-palmas/\">Las Palmas</a> <a href=\"/es/chef-privado/cena-en-villa/\">Cenas en villa</a> <a href=\"/es/chef-privado/cumpleanos-y-celebraciones/\">Celebraciones</a> <a href=\"/es/chef-privado/brunch/\">Brunch</a> <a href=\"/es/chef-privado/yates-y-estancias-largas/\">Yates y estancias largas</a> <a href=\"/es/chef-privado/como-funciona-el-precio/\">Cómo funciona el precio</a></p>"
+};
 function foot(l) {
   return `</main>
 <footer class="foot">
   <div class="wrap foot-in">
     <p><span class="foot-logo" role="img" aria-label="${l.footLogoAlt}"></span></p>
     <p>${l.footLine}</p>
+    ${footRows[l.code]}
     <p>
       <a href="mailto:alexpetruchelaru@gmail.com">alexpetruchelaru@gmail.com</a> &middot;
       <a href="tel:+34641275731">+34 641 275 731</a>
@@ -522,12 +527,180 @@ function indexPage(recipes, code) {
 ` + foot(l);
 }
 
+/* ---------- service, area and guide pages ---------- */
+/* content/pages/*.json. One file holds both languages. English pages live
+   under /private-chef/, Spanish under /es/chef-privado/. */
+const PAGES_SRC = path.join(__dirname, "content", "pages");
+const PL = {
+  en: { dir: path.join(__dirname, "private-chef"), base: "/private-chef",
+    menusHead: "Menus that suit this", faqHead: "Questions", moreHead: "More from the chef",
+    kinds: { area: "Where I cook", event: "Occasions", guide: "Guides" },
+    ctaHead: "Check a date", ctaBody: "Tell me the date, how many are at the table and where you are. You will have a full price the same day.",
+    footHead: "Where and when", pagesHome: "Private chef services" },
+  es: { dir: path.join(__dirname, "es", "chef-privado"), base: "/es/chef-privado",
+    menusHead: "Menús que encajan", faqHead: "Preguntas", moreHead: "Más del chef",
+    kinds: { area: "Dónde cocino", event: "Ocasiones", guide: "Guías" },
+    ctaHead: "Consultar una fecha", ctaBody: "Dime la fecha, cuántos sois y dónde estás. Ese mismo día tienes un precio completo.",
+    footHead: "Dónde y cuándo", pagesHome: "Servicios de chef privado" }
+};
+const MENU_NAMES = { huerta: "Huerta", travesia: "Travesía", sobremesa: "Sobremesa", brasa: "Brasa", "media-manana": "Media Mañana" };
+
+function loadPages() {
+  if (!fs.existsSync(PAGES_SRC)) return [];
+  const out = [];
+  for (const f of fs.readdirSync(PAGES_SRC).filter((x) => x.endsWith(".json")).sort()) {
+    const p = JSON.parse(fs.readFileSync(path.join(PAGES_SRC, f), "utf8"));
+    p.id = f.replace(/\.json$/, "");
+    for (const code of ["en", "es"]) {
+      const v = p[code];
+      if (!v) throw new Error(f + ": missing " + code + " block");
+      for (const k of ["slug", "title", "description", "lede", "sections"]) {
+        if (!v[k]) throw new Error(f + " (" + code + "): missing " + k);
+      }
+    }
+    out.push(p);
+  }
+  return out;
+}
+
+const pageUrl = (code, p) => SITE + PL[code].base + "/" + p[code].slug + "/";
+
+function servicePage(p, code, all) {
+  const l = L[code], pl = PL[code], v = p[code];
+  const url = pageUrl(code, p);
+  const homeHref = code === "es" ? "/es/" : "/";
+  const alternates = [["en", pageUrl("en", p)], ["es", pageUrl("es", p)], ["x-default", pageUrl("en", p)]];
+  const business = { "@type": "Organization", "@id": SITE + "/#business", name: "Alex Chelaru, Private Chef", url: SITE + "/" };
+  const faq = v.faq || [];
+
+  const graph = [
+    {
+      "@type": "WebPage", "@id": url, url, inLanguage: code, name: v.title, description: v.description,
+      isPartOf: { "@id": SITE + "/#website" },
+      primaryImageOfPage: p.image ? { "@type": "ImageObject", url: SITE + p.image } : undefined,
+      datePublished: p.date, dateModified: p.updated || p.date,
+      about: { "@id": url + "#service" }
+    },
+    {
+      "@type": "Service", "@id": url + "#service", name: v.title, description: v.description,
+      serviceType: code === "es" ? "Chef privado" : "Private chef",
+      provider: business,
+      areaServed: { "@type": "Place", name: "Gran Canaria" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: l.home, item: SITE + homeHref },
+        { "@type": "ListItem", position: 2, name: pl.pagesHome, item: SITE + pl.base + "/" },
+        { "@type": "ListItem", position: 3, name: v.seoTitle || v.title, item: url }
+      ]
+    }
+  ];
+  if (faq.length) graph.push({
+    "@type": "FAQPage", "@id": url + "#faq", inLanguage: code,
+    mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } }))
+  });
+
+  const menuHref = (id) => (code === "es" ? "/es/#" : "/#") + id;
+  const menus = (p.menus || []).map((id) => `<a href="${menuHref(id)}">${esc(MENU_NAMES[id])}</a>`).join("\n        ");
+  const rel = (p.related || []).map((id) => all.find((x) => x.id === id)).filter(Boolean);
+
+  return head(l, {
+    title: (v.seoTitle || v.title) + " | Alex Chelaru",
+    description: v.description,
+    url, image: p.image, schema: { "@context": "https://schema.org", "@graph": graph }, alternates,
+    switchHref: pageUrl(l.other, p).replace(SITE, "")
+  }) + `
+  <article class="wrap recipe svc">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="${homeHref}">${l.home}</a> <span aria-hidden="true">/</span> <a href="${pl.base}/">${pl.pagesHome}</a>
+    </nav>
+    <header class="recipe-head">
+      <p class="eyebrow">${esc(v.eyebrow || "")}</p>
+      <h1>${esc(v.title)}</h1>
+      <p class="recipe-summary">${esc(v.lede)}</p>
+    </header>
+    ${p.image ? `<figure class="recipe-fig"><img src="${esc(p.image)}" alt="${esc(v.imageAlt || v.title)}" width="1200" height="900" fetchpriority="high" decoding="async"></figure>` : ""}
+    <div class="svc-body">
+      ${v.sections.map((s) => `<section>
+        <h2>${esc(s.h)}</h2>
+        ${s.p.map((t) => `<p>${esc(t)}</p>`).join("\n        ")}
+      </section>`).join("\n      ")}
+    </div>
+    ${menus ? `<section class="svc-menus" aria-labelledby="sm-h">
+      <h2 id="sm-h">${pl.menusHead}</h2>
+      <p class="svc-menu-links">
+        ${menus}
+      </p>
+    </section>` : ""}
+    ${faq.length ? `<section class="svc-faq" aria-labelledby="sf-h">
+      <h2 id="sf-h">${pl.faqHead}</h2>
+      ${faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("\n      ")}
+    </section>` : ""}
+    ${rel.length ? `<section class="rel" aria-labelledby="sr-h">
+      <h2 class="rel-h" id="sr-h">${pl.moreHead}</h2>
+      <div class="rel-grid">
+        ${rel.map((x) => `<a class="rel-card" href="${pl.base}/${esc(x[code].slug)}/"><b>${esc(x[code].seoTitle || x[code].title)}</b></a>`).join("\n        ")}
+      </div>
+    </section>` : ""}
+    <aside class="recipe-cta">
+      <h2>${pl.ctaHead}</h2>
+      <p>${pl.ctaBody}</p>
+      <a class="cta-date" href="${homeHref}#enquire">${l.ctaFull}
+        <svg width="15" height="10" viewBox="0 0 15 10" fill="none" aria-hidden="true"><path d="M0 5h13M9 1l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+      </a>
+    </aside>
+  </article>
+` + foot(l);
+}
+
+function servicesIndex(all, code) {
+  const l = L[code], pl = PL[code];
+  const url = SITE + pl.base + "/";
+  const homeHref = code === "es" ? "/es/" : "/";
+  const title = code === "es" ? "Chef privado en Gran Canaria: dónde cocino y para qué ocasiones" : "Private Chef in Gran Canaria: Where I Cook and For What";
+  const desc = code === "es"
+    ? "Dónde cocina Alex Chelaru como chef privado en Gran Canaria, para qué ocasiones y cómo se calcula el precio."
+    : "Where Alex Chelaru works as a private chef in Gran Canaria, which occasions he cooks for, and how pricing works.";
+  const lede = code === "es"
+    ? "Cocino en villas y casas de todo el sur y el oeste de Gran Canaria, y en Las Palmas. Elige tu zona o tu ocasión."
+    : "I cook in villas and homes across the south and west of Gran Canaria, and in Las Palmas. Pick your area or your occasion.";
+  const schema = {
+    "@context": "https://schema.org", "@type": "CollectionPage", "@id": url, inLanguage: code,
+    name: title, description: desc, isPartOf: { "@id": SITE + "/#website" }, about: { "@id": SITE + "/#business" },
+    mainEntity: { "@type": "ItemList", itemListElement: all.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p[code].title, url: pageUrl(code, p) })) }
+  };
+  const groups = ["area", "event", "guide"].map((k) => ({ k, items: all.filter((p) => p.kind === k) })).filter((g) => g.items.length);
+  return head(l, {
+    title: title + " | Alex Chelaru", description: desc, url, schema,
+    alternates: [["en", SITE + PL.en.base + "/"], ["es", SITE + PL.es.base + "/"], ["x-default", SITE + PL.en.base + "/"]],
+    switchHref: PL[l.other].base + "/"
+  }) + `
+  <section class="sec wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="${homeHref}">${l.home}</a> <span aria-hidden="true">/</span> ${pl.pagesHome}</nav>
+    <div class="sec-head">
+      <p class="eyebrow">${pl.pagesHome}</p>
+      <h1>${esc(title)}</h1>
+      <p>${esc(lede)}</p>
+    </div>
+    ${groups.map((g) => `<section class="recipe-group" aria-labelledby="pg-${g.k}">
+      <h2 class="recipe-group-h" id="pg-${g.k}">${pl.kinds[g.k]}</h2>
+      <div class="rel-grid">
+        ${g.items.map((p) => `<a class="rel-card" href="${pl.base}/${esc(p[code].slug)}/"><b>${esc(p[code].seoTitle || p[code].title)}</b><i>${esc(p[code].eyebrow || "")}</i></a>`).join("\n        ")}
+      </div>
+    </section>`).join("\n    ")}
+  </section>
+` + foot(l);
+}
+
 /* ---------- sitemap ---------- */
-function sitemap(recipes) {
+function sitemap(recipes, pages) {
   const today = new Date().toISOString().slice(0, 10);
   const pairs = [
     { en: SITE + "/", es: SITE + "/es/", pri: "1.0" },
     { en: indexUrl("en"), es: indexUrl("es"), pri: "0.8" },
+    { en: SITE + PL.en.base + "/", es: SITE + PL.es.base + "/", pri: "0.8" },
+    ...pages.map((p) => ({ en: pageUrl("en", p), es: pageUrl("es", p), pri: "0.8", lastmod: p.updated || p.date })),
     ...recipes.map((r) => ({
       en: urlFor("en", r.slug),
       es: r.es ? urlFor("es", r.slug) : null,
@@ -560,6 +733,7 @@ ${rows.join("\n")}
 
 /* ---------- run ---------- */
 const recipes = load();
+const pages = loadPages();
 
 for (const code of ["en", "es"]) {
   const l = L[code];
@@ -572,7 +746,18 @@ for (const code of ["en", "es"]) {
   }
   fs.writeFileSync(path.join(l.dir, "index.html"), indexPage(recipes, code));
 }
-fs.writeFileSync(path.join(__dirname, "sitemap.xml"), sitemap(recipes));
+for (const code of ["en", "es"]) {
+  if (!pages.length) break;
+  const pl = PL[code];
+  fs.mkdirSync(pl.dir, { recursive: true });
+  for (const p of pages) {
+    const dir = path.join(pl.dir, p[code].slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), servicePage(p, code, pages));
+  }
+  fs.writeFileSync(path.join(pl.dir, "index.html"), servicesIndex(pages, code));
+}
+fs.writeFileSync(path.join(__dirname, "sitemap.xml"), sitemap(recipes, pages));
 
 const withEs = recipes.filter((r) => r.es).length;
 console.log("Built " + recipes.length + " recipe" + (recipes.length === 1 ? "" : "s") +
