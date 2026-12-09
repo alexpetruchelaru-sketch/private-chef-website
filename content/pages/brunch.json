@@ -2,32 +2,52 @@
   "kind": "event",
   "date": "2026-12-09",
   "image": "/img/media-manana-brunch-avocado-poached-egg-gran-canaria.webp",
-  "menus": ["media-manana"],
-  "related": ["villa-dinner", "las-palmas", "how-pricing-works"],
+  "menus": [
+    "media-manana"
+  ],
+  "related": [
+    "villa-dinner",
+    "las-palmas",
+    "how-pricing-works"
+  ],
   "en": {
     "slug": "brunch",
     "title": "Private Chef for Brunch in Gran Canaria",
     "seoTitle": "Private Chef for Brunch in Gran Canaria",
     "eyebrow": "Late breakfast",
     "description": "A private chef for brunch in Gran Canaria. Media Mañana is a late breakfast cooked to order in your kitchen: Turkish eggs, fresh hollandaise and pancakes.",
-    "lede": "A late breakfast cooked in your kitchen, for a morning that starts slowly and has no fixed end.",
+    "lede": "Some mornings should not have an end time. Media Mañana is the meal for those: a breakfast that starts late and is in no hurry.",
     "imageAlt": "Crushed avocado and a poached egg on toasted bread on a pale ceramic plate",
     "sections": [
-      { "h": "Media Mañana", "p": [
-        "Bread, fruit, juice and coffee are on the table before anyone sits down, and they stay there. Then each guest chooses one plate, cooked to order.",
-        "There are Turkish eggs under warm harissa oil, and hollandaise made at the moment and never held. Pancakes come out in twos, so the last is as warm as the first."
-      ]},
-      { "h": "How it works", "p": [
-        "I arrive with everything, including my knives, and need only an oven and two working burners. I cook in your kitchen, serve at your table and clear up before I go.",
-        "Vegetarian guests are looked after, and the fourteen EU allergens are declared on the back of the menu card."
-      ]},
-      { "h": "Booking", "p": [
-        "I need at least five days’ notice. Tell me the date, how many are at the table and where you are on the island, and you will have a full price the same day."
-      ]}
+      {
+        "h": "What lands on the table",
+        "p": [
+          "Bread, fruit, juice and coffee are there before anyone sits down, and they stay. Then each person picks one plate, and I cook it to order.",
+          "Turkish eggs under warm harissa oil. Hollandaise made at the moment and never held. Pancakes that come out in twos, so the last one is as warm as the first."
+        ]
+      },
+      {
+        "h": "In your kitchen",
+        "p": [
+          "I bring everything, knives included, and need only an oven and two working burners. I serve at your table and clear up before I go. Vegetarians are looked after, and the fourteen EU allergens are declared on the back of the card."
+        ]
+      },
+      {
+        "h": "Booking",
+        "p": [
+          "Five days’ notice. Tell me the date, how many of you there are and where on the island, and the full price comes back the same day."
+        ]
+      }
     ],
     "faq": [
-      { "q": "Is brunch the same as the dinner menus?", "a": "No. Media Mañana is its own menu, a late breakfast where each guest chooses one plate cooked to order." },
-      { "q": "Do you cook brunch for a small table?", "a": "Yes. Tell me how many you are and I will quote for exactly that table." }
+      {
+        "q": "Is brunch the same as the dinner menus?",
+        "a": "No. Media Mañana is its own menu, a late breakfast where each guest chooses one plate cooked to order."
+      },
+      {
+        "q": "Do you cook brunch for a small table?",
+        "a": "Yes. Tell me how many you are and I will quote for exactly that table."
+      }
     ]
   },
   "es": {
@@ -36,24 +56,38 @@
     "seoTitle": "Chef privado para brunch en Gran Canaria",
     "eyebrow": "Desayuno tardío",
     "description": "Un chef privado para brunch en Gran Canaria. Media Mañana es un desayuno tardío cocinado al momento en tu cocina: huevos turcos, holandesa recién hecha y tortitas.",
-    "lede": "Un desayuno tardío cocinado en tu cocina, para una mañana que empieza despacio y no tiene hora de acabar.",
+    "lede": "Algunas mañanas no deberían tener hora de fin. Media Mañana es la comida para esas: un desayuno que empieza tarde y no tiene prisa.",
     "imageAlt": "Aguacate aplastado y un huevo escalfado sobre pan tostado en un plato de cerámica clara",
     "sections": [
-      { "h": "Media Mañana", "p": [
-        "Pan, fruta, zumo y café están en la mesa antes de que nadie se siente, y se quedan allí. Después cada invitado elige un plato, cocinado al momento.",
-        "Hay huevos turcos con aceite de harissa templado, y holandesa hecha en el momento y nunca guardada. Las tortitas salen de dos en dos, para que la última esté tan caliente como la primera."
-      ]},
-      { "h": "Cómo funciona", "p": [
-        "Llego con todo, incluidos mis cuchillos, y solo necesito un horno y dos fuegos que funcionen. Cocino en tu cocina, sirvo en tu mesa y lo recojo todo antes de irme.",
-        "Los invitados vegetarianos están atendidos, y los catorce alérgenos de la UE figuran al dorso de la carta."
-      ]},
-      { "h": "Cómo reservar", "p": [
-        "Necesito al menos cinco días de antelación. Dime la fecha, cuántos sois y en qué parte de la isla estás, y ese mismo día tienes un precio completo."
-      ]}
+      {
+        "h": "Lo que llega a la mesa",
+        "p": [
+          "Pan, fruta, zumo y café están allí antes de que nadie se siente, y se quedan. Después cada persona elige un plato y lo cocino al momento.",
+          "Huevos turcos con aceite de harissa templado. Holandesa hecha en el momento y nunca guardada. Tortitas que salen de dos en dos, para que la última esté tan caliente como la primera."
+        ]
+      },
+      {
+        "h": "En tu cocina",
+        "p": [
+          "Llevo todo, cuchillos incluidos, y solo necesito un horno y dos fuegos que funcionen. Sirvo en tu mesa y lo recojo todo antes de irme. Los vegetarianos están atendidos, y los catorce alérgenos de la UE figuran al dorso de la carta."
+        ]
+      },
+      {
+        "h": "Reservar",
+        "p": [
+          "Cinco días de antelación. Dime la fecha, cuántos sois y en qué parte de la isla, y el precio completo vuelve ese mismo día."
+        ]
+      }
     ],
     "faq": [
-      { "q": "¿El brunch es lo mismo que los menús de cena?", "a": "No. Media Mañana es un menú propio, un desayuno tardío en el que cada invitado elige un plato cocinado al momento." },
-      { "q": "¿Cocinas brunch para una mesa pequeña?", "a": "Sí. Dime cuántos sois y presupuesto exactamente esa mesa." }
+      {
+        "q": "¿El brunch es lo mismo que los menús de cena?",
+        "a": "No. Media Mañana es un menú propio, un desayuno tardío en el que cada invitado elige un plato cocinado al momento."
+      },
+      {
+        "q": "¿Cocinas brunch para una mesa pequeña?",
+        "a": "Sí. Dime cuántos sois y presupuesto exactamente esa mesa."
+      }
     ]
   }
 }

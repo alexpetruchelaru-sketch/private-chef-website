@@ -2,32 +2,55 @@
   "kind": "area",
   "date": "2026-12-09",
   "image": "/img/travesia-menu-canarian-fish-clams-private-chef-dinner.webp",
-  "menus": ["travesia", "brasa", "huerta"],
-  "related": ["maspalomas", "yacht-and-long-stays", "how-pricing-works"],
+  "menus": [
+    "travesia",
+    "brasa",
+    "huerta"
+  ],
+  "related": [
+    "maspalomas",
+    "yacht-and-long-stays",
+    "how-pricing-works"
+  ],
   "en": {
     "slug": "mogan-puerto-rico",
     "title": "Private Chef in Mogán and Puerto Rico",
     "seoTitle": "Private Chef in Mogán and Puerto Rico",
     "eyebrow": "South-west Gran Canaria",
     "description": "Private chef cooking in villas and homes around Mogán and Puerto Rico, with yacht service at Puerto de Mogán by arrangement. Dinner cooked in your own kitchen.",
-    "lede": "I cook in villas and homes around Mogán and Puerto Rico. Yachts at Puerto de Mogán can be arranged too.",
+    "lede": "The fish I cook with comes off the same coast you are probably looking at from the terrace. Mogán and Puerto Rico are a good place to be a fish cook.",
     "imageAlt": "Plated fish courses with clams and samphire on a candlelit table",
     "sections": [
-      { "h": "Fish from the same coast", "p": [
-        "The fish on my menus is line caught off Arguineguín and cured the same morning, on the same coast as Puerto Rico and Mogán. Travesía is the menu built around it, served cold in a clear tomato dashi, with kid goat glazed in palm honey and star anise to follow.",
-        "If you would rather eat from the fire, Brasa is cooked over coals for a long afternoon and needs at least six people."
-      ]},
-      { "h": "Villas, apartments and boats", "p": [
-        "In a villa or apartment I cook in your kitchen and need only an oven and two working burners. I bring the rest, including knives, board and pans, and I wash up before I leave.",
-        "Yachts at Puerto de Mogán and Pasito Blanco are by arrangement. Tell me the date, how many are aboard and where the boat is berthed, and I will confirm what is possible."
-      ]},
-      { "h": "Booking", "p": [
-        "I need at least five days’ notice. Give me the date, the number of guests and the address, and you will have a full price the same day."
-      ]}
+      {
+        "h": "Fish, then fire",
+        "p": [
+          "It is line caught off Arguineguín and cured the same morning. Travesía is built around it, served cold in a clear tomato dashi, with kid goat glazed in palm honey and star anise to follow.",
+          "If you would rather eat from the fire, that is Brasa: everything cooked over coals and brought to the table as it comes off, for six people or more."
+        ]
+      },
+      {
+        "h": "Villa, apartment or boat",
+        "p": [
+          "On land I need an oven and two working burners and bring the rest, down to my own pans. I wash up before I go.",
+          "Yachts at Puerto de Mogán and Pasito Blanco I do by arrangement. Send me the date, the number aboard and where she is berthed, and I will tell you straight what is possible."
+        ]
+      },
+      {
+        "h": "Timing",
+        "p": [
+          "Five days’ notice, at least. Send the date, how many of you there are and the address, and the full price comes back the same day."
+        ]
+      }
     ],
     "faq": [
-      { "q": "Can you cook on a yacht at Puerto de Mogán?", "a": "By arrangement, yes. Tell me the date, the number of guests and the berth, and I will confirm what is possible." },
-      { "q": "Can you also arrange the boat or a driver?", "a": "I only cook. For the boat, the villa or a driver I recommend Alba Zas, a private concierge for the Canary Islands. They can book the dinner together with everything else." }
+      {
+        "q": "Can you cook on a yacht at Puerto de Mogán?",
+        "a": "By arrangement, yes. Tell me the date, the number of guests and the berth, and I will confirm what is possible."
+      },
+      {
+        "q": "Can you also arrange the boat or a driver?",
+        "a": "I only cook. For the boat, the villa or a driver I recommend Alba Zas, a private concierge for the Canary Islands. They can book the dinner together with everything else."
+      }
     ]
   },
   "es": {
@@ -36,24 +59,39 @@
     "seoTitle": "Chef privado en Mogán y Puerto Rico",
     "eyebrow": "Suroeste de Gran Canaria",
     "description": "Chef privado en villas y casas de Mogán y Puerto Rico, con servicio en yate en Puerto de Mogán bajo petición. Cena cocinada en tu propia cocina.",
-    "lede": "Cocino en villas y casas de Mogán y Puerto Rico. También puedo organizar el servicio en yates de Puerto de Mogán.",
+    "lede": "El pescado con el que cocino sale de la misma costa que probablemente estás mirando desde la terraza. Mogán y Puerto Rico son un buen sitio para ser cocinero de pescado.",
     "imageAlt": "Platos de pescado con almejas y salicornia sobre una mesa a la luz de las velas",
     "sections": [
-      { "h": "Pescado de la misma costa", "p": [
-        "El pescado de mis menús es de anzuelo, frente a Arguineguín, y lo curo esa misma mañana, en la misma costa que Puerto Rico y Mogán. Travesía es el menú construido a su alrededor, servido frío en un dashi de tomate claro, con baifo glaseado con miel de palma y anís estrellado después.",
-        "Si prefieres comer del fuego, Brasa se cocina sobre brasas durante una tarde larga y necesita al menos seis personas."
-      ]},
-      { "h": "Villas, apartamentos y barcos", "p": [
-        "En una villa o un apartamento cocino en tu cocina y solo necesito un horno y dos fuegos que funcionen. Llevo todo lo demás, con cuchillos, tabla y sartenes, y lo dejo limpio al irme.",
-        "Los yates de Puerto de Mogán y Pasito Blanco son bajo petición. Dime la fecha, cuántos sois a bordo y dónde está amarrado el barco, y te confirmo qué es posible."
-      ]},
-      { "h": "Cómo reservar", "p": [
-        "Necesito al menos cinco días de antelación. Dime la fecha, cuántos sois y la dirección, y ese mismo día tienes un precio completo."
-      ]}
+      {
+        "h": "Primero el pescado, luego el fuego",
+        "p": [
+          "Es de anzuelo, frente a Arguineguín, y lo curo esa misma mañana. Travesía se construye en torno a él, servido frío en un dashi de tomate claro, con baifo glaseado con miel de palma y anís estrellado después.",
+          "Si prefieres comer del fuego, es Brasa: todo cocinado sobre brasas y llevado a la mesa según sale, para seis personas o más."
+        ]
+      },
+      {
+        "h": "Villa, apartamento o barco",
+        "p": [
+          "En tierra necesito un horno y dos fuegos que funcionen, y llevo lo demás, hasta mis propias sartenes. Lo dejo lavado al irme.",
+          "Los yates de Puerto de Mogán y Pasito Blanco los hago bajo petición. Mándame la fecha, cuántos vais a bordo y dónde está amarrado, y te digo con franqueza qué es posible."
+        ]
+      },
+      {
+        "h": "Plazos",
+        "p": [
+          "Cinco días de antelación como mínimo. Mándame la fecha, cuántos sois y la dirección, y el precio completo vuelve ese mismo día."
+        ]
+      }
     ],
     "faq": [
-      { "q": "¿Puedes cocinar en un yate en Puerto de Mogán?", "a": "Bajo petición, sí. Dime la fecha, el número de invitados y el amarre, y te confirmo qué es posible." },
-      { "q": "¿Puedes encargarte también del barco o de un conductor?", "a": "Yo solo cocino. Para el barco, la villa o un conductor recomiendo a Alba Zas, un conserje privado para las Islas Canarias. Pueden reservar la cena junto con todo lo demás." }
+      {
+        "q": "¿Puedes cocinar en un yate en Puerto de Mogán?",
+        "a": "Bajo petición, sí. Dime la fecha, el número de invitados y el amarre, y te confirmo qué es posible."
+      },
+      {
+        "q": "¿Puedes encargarte también del barco o de un conductor?",
+        "a": "Yo solo cocino. Para el barco, la villa o un conductor recomiendo a Alba Zas, un conserje privado para las Islas Canarias. Pueden reservar la cena junto con todo lo demás."
+      }
     ]
   }
 }

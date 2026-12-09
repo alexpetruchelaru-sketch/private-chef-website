@@ -2,31 +2,54 @@
   "kind": "event",
   "date": "2026-12-09",
   "image": "/img/sobremesa-menu-celebration-lamb-private-chef-gran-canaria.webp",
-  "menus": ["sobremesa", "brasa"],
-  "related": ["villa-dinner", "yacht-and-long-stays", "how-pricing-works"],
+  "menus": [
+    "sobremesa",
+    "brasa"
+  ],
+  "related": [
+    "villa-dinner",
+    "yacht-and-long-stays",
+    "how-pricing-works"
+  ],
   "en": {
     "slug": "birthdays-and-celebrations",
     "title": "Private Chef for Birthdays and Celebrations in Gran Canaria",
     "seoTitle": "Private Chef for Birthdays and Celebrations",
     "eyebrow": "Celebrations",
     "description": "A private chef for birthdays, anniversaries and celebrations in Gran Canaria. Sobremesa is the celebration menu, and any dinner can be written around a dish that matters to you.",
-    "lede": "Birthdays, anniversaries and family tables, cooked at home so nobody has to leave the party to host it.",
+    "lede": "Somebody is turning forty, or fifty, or has been married for thirty years. The best version of that night keeps the host at the table, and I would like to be the one in the kitchen.",
     "imageAlt": "A rack of meat carved onto a ridged plate on a wooden kitchen table",
     "sections": [
-      { "h": "The celebration menu", "p": [
-        "Sobremesa is named for the hour after the plates are cleared. It runs from prawn on focaccia with black garlic, through hand-cut beef under a cured yolk, to suckling pig confited for six hours. It ends with island cheeses, quince and gofio, so the evening has somewhere left to go."
-      ]},
-      { "h": "Or something that is only yours", "p": [
-        "A birthday can be built around a dish somebody has been talking about for years. A dinner can start from one ingredient, or be a tasting for two, or canapés for forty. If none of the five menus is quite your evening, tell me what is, and I will write one for your table.",
-        "For a crowd that wants to stay outside, Brasa is cooked over coals and brought to the table as it comes off the fire. It needs at least six people."
-      ]},
-      { "h": "Bigger tables", "p": [
-        "Groups of nine or more are quoted at a lower rate per person. I need at least five days’ notice, and for a date in high season it helps to ask earlier."
-      ]}
+      {
+        "h": "Sobremesa, the celebration menu",
+        "p": [
+          "It is named for the hour after the plates are cleared, and it is built for that hour. Prawn on focaccia with black garlic, with a chilli oil that arrives a second late. Beef cut by hand beneath a yolk cured until it grates. Suckling pig confited for six hours, then crisped until the skin shatters under a spoon.",
+          "It ends with island cheeses, quince and gofio, on purpose, so the evening has somewhere left to go."
+        ]
+      },
+      {
+        "h": "Or build it around one thing",
+        "p": [
+          "A birthday dinner can start from a dish somebody has talked about for years. It can be a tasting for two, or canapés for forty. If none of my five menus is quite your night, tell me what is, and I will write it.",
+          "For a crowd that wants to stay outside, Brasa is cooked over coals and brought to the table as it comes off the fire. It wants six people or more."
+        ]
+      },
+      {
+        "h": "Bigger tables",
+        "p": [
+          "From nine people up, the price per person comes down. Five days’ notice at least, and ask earlier for a date in high season."
+        ]
+      }
     ],
     "faq": [
-      { "q": "Can you cook for a large group?", "a": "Yes. Canapés for forty are possible, and groups of nine or more are quoted at a lower rate per person." },
-      { "q": "Can the menu be built around a particular dish?", "a": "Yes. Tell me the dish, or who it is for, when you enquire and I will write the menu around it." }
+      {
+        "q": "Can you cook for a large group?",
+        "a": "Yes. Canapés for forty are possible, and groups of nine or more are quoted at a lower rate per person."
+      },
+      {
+        "q": "Can the menu be built around a particular dish?",
+        "a": "Yes. Tell me the dish, or who it is for, when you enquire and I will write the menu around it."
+      }
     ]
   },
   "es": {
@@ -35,23 +58,39 @@
     "seoTitle": "Chef privado para cumpleaños y celebraciones",
     "eyebrow": "Celebraciones",
     "description": "Un chef privado para cumpleaños, aniversarios y celebraciones en Gran Canaria. Sobremesa es el menú de celebración, y cualquier cena puede escribirse en torno a un plato que te importe.",
-    "lede": "Cumpleaños, aniversarios y mesas familiares, cocinados en casa para que nadie tenga que irse de la fiesta para atenderla.",
+    "lede": "Alguien cumple cuarenta, o cincuenta, o lleva treinta años casado. La mejor versión de esa noche mantiene al anfitrión en la mesa, y a mí me gustaría ser quien está en la cocina.",
     "imageAlt": "Un costillar tallado sobre un plato con surcos en una mesa de cocina de madera",
     "sections": [
-      { "h": "El menú de celebración", "p": [
-        "Sobremesa se llama así por la hora que sigue a retirar los platos. Va de la gamba sobre focaccia con ajo negro, pasando por la ternera cortada a mano bajo una yema curada, hasta el cochinillo confitado durante seis horas. Termina con quesos de la isla, membrillo y gofio, para que la noche tenga adónde ir."
-      ]},
-      { "h": "O algo que sea solo tuyo", "p": [
-        "Un cumpleaños puede construirse en torno a un plato del que alguien lleva años hablando. Una cena puede partir de un solo ingrediente, ser un menú degustación para dos o unos canapés para cuarenta. Si ninguno de los cinco menús es del todo tu noche, dime cuál es y escribo uno para tu mesa.",
-        "Para un grupo que quiere quedarse fuera, Brasa se cocina sobre brasas y llega a la mesa según sale del fuego. Necesita al menos seis personas."
-      ]},
-      { "h": "Mesas grandes", "p": [
-        "Los grupos de nueve o más tienen un precio por persona más bajo. Necesito al menos cinco días de antelación, y para una fecha de temporada alta conviene preguntar antes."
-      ]}
+      {
+        "h": "Sobremesa, el menú de celebración",
+        "p": [
+          "Se llama así por la hora que sigue a retirar los platos, y está pensado para esa hora. Gamba sobre focaccia con ajo negro, con un aceite de guindilla que llega un segundo tarde. Ternera cortada a mano bajo una yema curada hasta que se ralla. Cochinillo confitado durante seis horas y crujiente hasta que la piel se rompe bajo la cuchara.",
+          "Termina con quesos de la isla, membrillo y gofio, a propósito, para que la noche tenga adónde ir."
+        ]
+      },
+      {
+        "h": "O constrúyelo en torno a una sola cosa",
+        "p": [
+          "Una cena de cumpleaños puede partir de un plato del que alguien lleva años hablando. Puede ser una degustación para dos o unos canapés para cuarenta. Si ninguno de mis cinco menús es del todo tu noche, dime cuál es y lo escribo.",
+          "Para un grupo que quiere quedarse fuera, Brasa se cocina sobre brasas y llega a la mesa según sale del fuego. Pide seis personas o más."
+        ]
+      },
+      {
+        "h": "Mesas grandes",
+        "p": [
+          "A partir de nueve personas el precio por persona baja. Cinco días de antelación como mínimo, y pregunta antes para una fecha de temporada alta."
+        ]
+      }
     ],
     "faq": [
-      { "q": "¿Puedes cocinar para un grupo grande?", "a": "Sí. Son posibles canapés para cuarenta, y los grupos de nueve o más tienen un precio por persona más bajo." },
-      { "q": "¿Se puede construir el menú en torno a un plato concreto?", "a": "Sí. Dime el plato, o para quién es, al consultar y escribo el menú en torno a él." }
+      {
+        "q": "¿Puedes cocinar para un grupo grande?",
+        "a": "Sí. Son posibles canapés para cuarenta, y los grupos de nueve o más tienen un precio por persona más bajo."
+      },
+      {
+        "q": "¿Se puede construir el menú en torno a un plato concreto?",
+        "a": "Sí. Dime el plato, o para quién es, al consultar y escribo el menú en torno a él."
+      }
     ]
   }
 }

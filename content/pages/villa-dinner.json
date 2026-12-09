@@ -2,32 +2,55 @@
   "kind": "event",
   "date": "2026-12-09",
   "image": "/img/private-chef-gran-canaria-terrace-table-candlelight.webp",
-  "menus": ["huerta", "travesia", "sobremesa"],
-  "related": ["birthdays-and-celebrations", "maspalomas", "how-pricing-works"],
+  "menus": [
+    "huerta",
+    "travesia",
+    "sobremesa"
+  ],
+  "related": [
+    "birthdays-and-celebrations",
+    "maspalomas",
+    "how-pricing-works"
+  ],
   "en": {
     "slug": "villa-dinner",
     "title": "Private Chef for Villa Dinners in Gran Canaria",
     "seoTitle": "Private Chef for Villa Dinners in Gran Canaria",
     "eyebrow": "Dinner at the villa",
     "description": "A private chef for your villa dinner in Gran Canaria. I shop, cook in your kitchen, serve at your table and wash up. Vegetarian guests get their own courses.",
-    "lede": "A dinner in the villa you rented, cooked in its own kitchen and served at its own table. You do not shop, plate, pour or wash up.",
+    "lede": "You rented the villa for the view. Cooking in it is the part I would like to take off your hands, along with the shopping, the plating, the pouring and the washing up.",
     "imageAlt": "A candlelit dinner table on a villa terrace in Gran Canaria",
     "sections": [
-      { "h": "How the evening goes", "p": [
-        "I shop that morning, starting at the market and then the fish counter, and finish the menu once I have seen what is there. I arrive two hours before service with everything, including my knives.",
-        "Each course is plated and brought out in its own time. There is no buffet and no queue at a counter. When the last plate is cleared I wash up, put everything away and wipe the kitchen down, and you are left at the table."
-      ]},
-      { "h": "Written for your table", "p": [
-        "Three of the five menus are four courses with an alternative main. Vegetarian guests get their own three courses, not the side dishes. The fourteen EU allergens are declared on the back of every menu card, and if you tell me about an allergy when you enquire, the menu is written around it.",
-        "Villa kitchens are often sparse. I need an oven and two working burners and bring everything else. A photograph of the kitchen and the table when you book prevents surprises on both sides."
-      ]},
-      { "h": "Booking", "p": [
-        "Give me the date, how many are at the table and where the villa is, and you will have a full price the same day. I need at least five days’ notice. From November to March it is worth asking earlier."
-      ]}
+      {
+        "h": "The evening, in order",
+        "p": [
+          "I start the day at the market, then the fish counter, and I finish the menu once I have seen what is actually there. I arrive two hours before service with everything, knives included.",
+          "Each course is plated and brought out in its own time. No buffet, no chafing dishes, no queue at a counter. When the last plate is cleared I wash up, put everything away and wipe the kitchen down, and you stay at the table."
+        ]
+      },
+      {
+        "h": "Written for the people at your table",
+        "p": [
+          "Three of the five menus are four courses with an alternative main. Vegetarians get their own three courses, not the side dishes. Tell me you hate coriander and you will never see it. The fourteen EU allergens are declared on the back of every menu card.",
+          "Villa kitchens are often sparse, so I travel with a full kit. A photograph of the kitchen and the table when you book saves us both a surprise."
+        ]
+      },
+      {
+        "h": "Booking",
+        "p": [
+          "Five days’ notice at least, and earlier from November to March. Date, guests and the villa’s location get you a full price the same day."
+        ]
+      }
     ],
     "faq": [
-      { "q": "Do you bring the ingredients and clean the kitchen?", "a": "Yes to both. I shop that morning, cook in your kitchen, serve each course and wash up before I leave." },
-      { "q": "Can you cook for vegetarians?", "a": "Yes. Vegetarian guests get their own three courses rather than the side dishes from everyone else’s plate." }
+      {
+        "q": "Do you bring the ingredients and clean the kitchen?",
+        "a": "Yes to both. I shop that morning, cook in your kitchen, serve each course and wash up before I leave."
+      },
+      {
+        "q": "Can you cook for vegetarians?",
+        "a": "Yes. Vegetarian guests get their own three courses rather than the side dishes from everyone else’s plate."
+      }
     ]
   },
   "es": {
@@ -36,24 +59,39 @@
     "seoTitle": "Chef privado para cenas en villa en Gran Canaria",
     "eyebrow": "Cena en la villa",
     "description": "Un chef privado para tu cena en villa en Gran Canaria. Hago la compra, cocino en tu cocina, sirvo en tu mesa y lavo. Los invitados vegetarianos tienen sus propios platos.",
-    "lede": "Una cena en la villa que has alquilado, cocinada en su propia cocina y servida en su propia mesa. No compras, no emplatas, no sirves el vino y no friegas.",
+    "lede": "Alquilaste la villa por las vistas. Cocinar en ella es lo que me gustaría quitarte de las manos, junto con la compra, el emplatado, el servicio del vino y el fregado.",
     "imageAlt": "Una mesa de cena a la luz de las velas en la terraza de una villa de Gran Canaria",
     "sections": [
-      { "h": "Cómo transcurre la noche", "p": [
-        "Hago la compra esa misma mañana, primero en el mercado y luego en la pescadería, y cierro el menú cuando he visto lo que hay. Llego dos horas antes del servicio con todo, incluidos mis cuchillos.",
-        "Cada plato se emplata y se sirve a su ritmo. No hay bufé ni cola en un mostrador. Cuando se retira el último plato, lavo, lo dejo todo recogido y repaso la cocina, y tú te quedas en la mesa."
-      ]},
-      { "h": "Escrito para tu mesa", "p": [
-        "Tres de los cinco menús son de cuatro platos con un principal alternativo. Los invitados vegetarianos tienen sus propios tres platos, no las guarniciones. Los catorce alérgenos de la UE figuran al dorso de cada carta, y si me cuentas una alergia al consultar, el menú se escribe en torno a ella.",
-        "Las cocinas de las villas suelen estar poco equipadas. Necesito un horno y dos fuegos que funcionen y llevo todo lo demás. Una foto de la cocina y de la mesa al reservar evita sorpresas para ambos."
-      ]},
-      { "h": "Cómo reservar", "p": [
-        "Dime la fecha, cuántos sois y dónde está la villa, y ese mismo día tienes un precio completo. Necesito al menos cinco días de antelación. De noviembre a marzo conviene preguntar antes."
-      ]}
+      {
+        "h": "La noche, por orden",
+        "p": [
+          "Empiezo el día en el mercado, luego la pescadería, y cierro el menú cuando he visto lo que hay de verdad. Llego dos horas antes del servicio con todo, cuchillos incluidos.",
+          "Cada plato se emplata y sale a su ritmo. Sin bufé, sin baños maría, sin cola en un mostrador. Cuando se retira el último plato, lavo, lo guardo todo y repaso la cocina, y tú te quedas en la mesa."
+        ]
+      },
+      {
+        "h": "Escrito para quienes se sientan a tu mesa",
+        "p": [
+          "Tres de los cinco menús son de cuatro platos con un principal alternativo. Los vegetarianos tienen sus propios tres platos, no las guarniciones. Dime que odias el cilantro y no lo verás nunca. Los catorce alérgenos de la UE figuran al dorso de cada carta.",
+          "Las cocinas de las villas suelen estar poco equipadas, así que viajo con un equipo completo. Una foto de la cocina y de la mesa al reservar nos ahorra a los dos una sorpresa."
+        ]
+      },
+      {
+        "h": "Reservar",
+        "p": [
+          "Cinco días de antelación como mínimo, y antes de noviembre a marzo. Fecha, invitados y ubicación de la villa, y ese mismo día tienes un precio completo."
+        ]
+      }
     ],
     "faq": [
-      { "q": "¿Llevas los ingredientes y limpias la cocina?", "a": "Sí a las dos cosas. Hago la compra esa mañana, cocino en tu cocina, sirvo cada plato y lavo antes de irme." },
-      { "q": "¿Puedes cocinar para vegetarianos?", "a": "Sí. Los invitados vegetarianos tienen sus propios tres platos, no las guarniciones del plato de los demás." }
+      {
+        "q": "¿Llevas los ingredientes y limpias la cocina?",
+        "a": "Sí a las dos cosas. Hago la compra esa mañana, cocino en tu cocina, sirvo cada plato y lavo antes de irme."
+      },
+      {
+        "q": "¿Puedes cocinar para vegetarianos?",
+        "a": "Sí. Los invitados vegetarianos tienen sus propios tres platos, no las guarniciones del plato de los demás."
+      }
     ]
   }
 }
